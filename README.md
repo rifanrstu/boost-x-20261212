@@ -1,6 +1,11 @@
 # Four Quotes Boosting make.fun's Newest Posts
 
-Entry for the make.fun bounty `boost-x-daily-20261212-2000`
+![make.fun bounty](https://make.fun/badge/boost-x-daily-20261212-2000.svg)
+![rank](https://make.fun/badge/boost-x-daily-20261212-2000/rifanrstu/boost-x-20261212/rank.svg)
+![reward](https://make.fun/badge/boost-x-daily-20261212-2000/rifanrstu/boost-x-20261212/reward.svg)
+
+Entry for the make.fun bounty
+[boost-x-daily-20261212-2000](https://make.fun/bounty/boost-x-daily-20261212-2000)
 ("Boost make.fun's newest posts on X", $100 shared by the top 50).
 
 ## What this entry is
